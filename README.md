@@ -34,3 +34,14 @@ with the relevant event or reservation ID.
 Reservations allow only GET and POST requests. PUT, PATCH, and DELETE are
 disabled because direct updates or deletion do not adjust available seats.
 The POST cancellation endpoint returns the reserved seats to the event.
+
+# Postman Screenshots:
+<img width="1032" height="758" alt="Screenshot 2026-12-20 215912" src="https://github.com/user-attachments/assets/bfeeed48-abb3-4607-9ee4-f89f1c222c5b" />
+# OverBooking
+<img width="1036" height="742" alt="Screenshot 2026-12-20 220710" src="https://github.com/user-attachments/assets/75cc246e-9f56-4e7a-9c53-f511a46ad15d" />
+## Successful cancellation
+<img width="1077" height="837" alt="Screenshot 2026-12-20 221131" src="https://github.com/user-attachments/assets/c6449b7f-bbd1-4464-ac7a-734d03576628" />
+<img width="1056" height="835" alt="Screenshot 2026-12-20 221221" src="https://github.com/user-attachments/assets/182522a8-6703-4d79-aa3a-2b1f76e95dba" />
+
+
+
